@@ -184,6 +184,8 @@ cb linkedin post "Excited to share our new agentic CLI tooling!"
 
 ---
 
+### 5. 🚀 Native Chrome CDP Bridge (`cb chrome:start` / `--attach`)
+
 Attach directly to your active native Google Chrome tabs without separate logins:
 
 ```bash
